@@ -1,0 +1,854 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* =========================================
+   1. ESTRUCTURA BASE DEL HEADER
+   ========================================= */
+.header-base {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column; 
+    justify-content: space-between; 
+    padding: 50px 0 20px 0; 
+}
+
+/* =========================================
+   2. FONDOS ESPECÍFICOS 
+   ========================================= */
+.encabezado {
+    background-image: url(../img/5\ tragos.jpg);
+}
+
+.Bebidas {
+    background-image: url(../img/cocteles3.jpg);
+}
+
+.barman {
+    background-image: url(../img/coctel\ barman.jpg);
+}
+
+.contacto {
+    background-image: url(../img/coctails.webp);
+}
+
+/* =========================================
+   3. COMPONENTE HERO (Textos sobre imagen)
+   ========================================= */
+.hero {
+    margin-bottom: 100px;
+    text-align: center;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: burlywood;
+
+    
+}
+
+.hero h1 {
+    color:thistle;
+    margin-bottom: 150px;
+    margin-top: 50px;
+}
+
+.hero h2 {
+    color:tan;
+    font-size: 2.2rem;
+    margin-bottom: 150px;
+}
+
+.hero .subtitulo {
+    color:teal;
+    font-size: 2.2rem;
+}
+
+/* =========================================
+   4. NAVEGACIÓN
+   ========================================= */
+.luciano {
+    background-color: rgba(17, 17, 17, 0.85); 
+    padding: 15px 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); 
+    margin-top: 30px; 
+}
+
+.luciano ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px; 
+    margin: 0;
+    padding: 0;
+    flex-wrap: wrap; /* Añadido para que no se rompa en celulares */
+}
+
+.luciano a {
+    text-decoration: none;
+    color: #fff; 
+    font-family: 'Poppins', sans-serif; 
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: uppercase; 
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: all 0.3s ease; 
+}
+
+.luciano a:hover {
+    background-color: #00e5ff; 
+    color: #111; 
+    box-shadow: 0 0 15px #00e5ff; 
+}
+
+/* =========================================
+   5. SECCIÓN CARTA (Grid de Productos)
+   ========================================= */
+.seccion-carta {
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.grid-carta {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.bloque {
+    background-color: slategrey;
+    padding: 25px;
+    border-radius: 0px;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.bloque:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.bloque h3 {
+    color: #f5c542;
+    margin-bottom: 15px;
+}
+
+.bloque ul {
+    list-style: none;
+    padding: 0;
+}
+
+.bloque li {
+    margin-bottom: 10px;
+    font-size: 14px;
+    line-height: 1.4;
+    color: #ffffff;
+}
+
+.bloque li::before {
+    content: "🍸 ";
+}
+
+/* =========================================
+   6. SERVICIOS (Main Principal)
+   ========================================= */
+.servicios {
+    padding: 80px 20px;
+    background-color: #111;
+    color: white;
+    text-align: center;
+}
+
+.titulo-seccion h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.titulo-seccion p {
+    color: #ccc;
+    margin-bottom: 50px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #1b1b1b;
+    padding: 30px;
+    border-radius: 0px;
+    width: 280px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.5);
+    
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.icono {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #ff9800;
+}
+
+.card p {
+    color: #ddd;
+}
+
+/* Botón Global */
+.btn {
+    display: inline-block;
+    margin-top: 50px;
+    background-color: #ff9800;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #ffb340;
+}
+
+/* =========================================
+   7. GALERÍA (Unificada)
+   ========================================= */
+.galeria {
+    margin-bottom: 150px;
+    font-size: 2.2rem;
+    padding: 80px 20px;
+    background-color: silver;
+    color: black;
+    text-align: center;
+}
+
+.titulo-galeria h2 {
+    font-size: 3.2rem;
+    margin-bottom: 150px;
+}
+
+.titulo-galeria p {
+    color:slategrey;
+    margin-bottom: 150px;
+    font-size: 4.2rem;
+}
+
+.grid-galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.foto {
+    overflow: hidden;
+    border-radius: 15px;
+    position: relative;
+}
+
+.foto img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.foto:hover img {
+    transform: scale(1.1);
+}
+
+/* =========================================
+   8. PAQUETES
+   ========================================= */
+.paquetes {
+    padding: 80px 20px;
+    background-color: #111;
+    color:tan;
+    text-align: center;
+}
+
+.titulo-paquetes h2 {
+    font-size: 100px;
+    margin-bottom: 100px;
+}
+
+.titulo-paquetes p {
+    color:beige;
+    font-size: 30px;
+    margin-bottom: 100px;
+}
+
+.contenedor-paquetes {
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.paquete {
+    background-color: #1c1c1c;
+    padding: 40px 30px;
+    border-radius: 20px;
+    width: 300px;
+    position: relative;
+    transition: 0.3s;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.4);
+}
+
+.paquete:hover {
+    transform: translateY(-5px);
+}
+
+.paquete h3 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #ff9800;
+}
+
+.paquete h4 {
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.paquete ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+.paquete ul li {
+    margin: 12px 0;
+    color: #ddd;
+}
+
+.btn-paquete {
+    display: inline-block;
+    background-color: #ff9800;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-paquete:hover {
+    background-color: #ffb340;
+}
+
+.destacado {
+    border: 2px solid #ff9800;
+    
+}
+
+.popular {
+    position: absolute;
+    top: -12px;
+    right: 20px;
+    background-color: #ff9800;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+/* =========================================
+   9. SECCIÓN VIDEO / HEADER INTERNO
+   ========================================= */
+.header-galeria {
+    height: 60vh;
+    background-image: url(../img/trago3.jpg);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    z-index: 1;
+}
+
+.contenido-header {
+    position: relative;
+    z-index: 2;
+}
+
+.contenido-header h1 {
+    font-size: 60px;
+}
+
+.filtros {
+    text-align: center;
+    margin: 50px 0;
+}
+
+.filtros button {
+    background-color: #222;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filtros button:hover {
+    background-color: #ff9800;
+}
+
+.video-evento {
+    padding: 80px 20px;
+    text-align: center;
+    color: white;
+}
+
+.video-evento video {
+    width: 80%;
+    border-radius: 20px;
+    margin-top: 30px;
+}
+
+.hero-video {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.video-fondo {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    z-index: -2;
+}
+
+.contenido-hero {
+    z-index: 2;
+}
+
+.contenido-hero h1 {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.contenido-hero h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+/* =========================================
+   10. ESTILOS ESPECÍFICOS PARA EL BOTÓN DE CONTACTO
+   ========================================= */
+
+/* Estilo base del botón dentro del menú */
+.luciano a.btn-contacto {
+    background-color: #ff9800;
+    color: white;
+    font-weight: bold;
+    border-radius: 0px;
+    padding: 8px 20px;
+    box-shadow: 0 4px 15px rgba(255, 152, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+
+.luciano a.btn-contacto:hover {
+    background-color: #00e5ff; 
+    color: #111; 
+    box-shadow: 0 0 20px #00e5ff; 
+    transform: translateY(-2px); 
+}
+
+/* =========================================
+   11. SECCIÓN DE CONTACTO Y FORMULARIO
+   ========================================= */
+.seccion-contacto {
+    padding: 80px 20px;
+    background-color: #111; 
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+
+.contenedor-formulario {
+    background-color: #1c1c1c; 
+    padding: 40px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 600px; 
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.4);
+    text-align: center;
+}
+
+.contenedor-formulario h2 {
+    font-size: 32px;
+    color: #ff9800; /* Tu naranja característico */
+    margin-bottom: 10px;
+}
+
+.contenedor-formulario p {
+    color: #bbb;
+    margin-bottom: 30px;
+    font-size: 15px;
+}
+
+/* Estilos del Formulario */
+.formulario-barra {
+    text-align: left; /* Alinea las etiquetas a la izquierda */
+}
+
+.grupo-input {
+    margin-bottom: 20px;
+}
+
+.grupo-input label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #ddd;
+    font-weight: 500;
+}
+
+/* Inputs, Selects y Textarea */
+.formulario-barra input,
+.formulario-barra select,
+.formulario-barra textarea {
+    width: 100%;
+    padding: 12px 15px;
+    background-color: #2a2a2a; /* Fondo interno de los campos */
+    border: 1px solid #444;
+    border-radius: 8px;
+    color: white;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Efecto cuando el cliente hace clic para escribir */
+.formulario-barra input:focus,
+.formulario-barra select:focus,
+.formulario-barra textarea:focus {
+    outline: none;
+    border-color: #ff9800; /* Borde naranja al seleccionar */
+    box-shadow: 0 0 8px rgba(255, 152, 0, 0.4);
+}
+
+/* Diseño en dos columnas para Fecha e Invitados */
+.grupo-doble {
+    display: flex;
+    gap: 20px;
+}
+
+.grupo-doble .grupo-input {
+    flex: 1; /* Hace que ambos midan lo mismo */
+}
+
+/* Botón de enviar formulario */
+.btn-enviar {
+    width: 100%;
+    background-color: #ff9800;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    margin-top: 10px;
+}
+
+.btn-enviar:hover {
+    background-color: #ffb340;
+    transform: translateY(-2px);
+}
+
+/* Adaptación para celulares */
+@media (max-width: 480px) {
+    .grupo-doble {
+        flex-direction: column; 
+        gap: 0;
+    }
+    .contenedor-formulario {
+        padding: 20px;
+    }
+}
+
+/* =========================================
+   12. CARRUSEL DE IMÁGENES AUTOMÁTICO
+   ========================================= */
+
+
+.galeria-eventos .grid-galeria {
+    display: none; 
+}
+
+
+.carrusel-contenedor {
+    width: 100%;
+    max-width: 800px; /* Ancho máximo de la foto en pantalla */
+    margin: 40px auto;
+    overflow: hidden; 
+    border-radius: 0px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.7);
+    border: 3px solid #ff9800; 
+}
+
+/* La tira que contiene todas las fotos una al lado de la otra */
+.carrusel-tira {
+    display: flex;
+    width: 800%; /* 8 fotos en total (6 originales + 2 repetidas) = 800% */
+    animation: cambioFoto 24s infinite ease-in-out; /* 24 segundos en total para dar la vuelta */
+}
+
+/* Forzamos a que cada foto ocupe exactamente el ancho del contenedor */
+.carrusel-tira .foto {
+    width: 100%;
+}
+
+.carrusel-tira .foto img {
+    width: 100%;
+    height: 450px; /* Alto fijo para que todas se vean parejas */
+    object-fit: cover; 
+    display: block;
+}
+
+/* LA ANIMACIÓN DE DESPLAZAMIENTO (Cálculo para 6 fotos únicas) */
+@keyframes cambioFoto {
+    /* Foto 1 */
+    0%, 12% { transform: translateX(0); }
+    
+    /* Transición a Foto 2 */
+    16%, 28% { transform: translateX(-12.5%); }
+    
+    /* Transición a Foto 3 */
+    32%, 44% { transform: translateX(-25%); }
+    
+    /* Transición a Foto 4 */
+    48%, 60% { transform: translateX(-37.5%); }
+    
+    /* Transición a Foto 5 */
+    64%, 76% { transform: translateX(-50%); }
+    
+    /* Transición a Foto 6 */
+    80%, 92% { transform: translateX(-62.5%); }
+    
+    /* Transición a la repetida (vuelve al inicio de golpe sin que se note) */
+    100% { transform: translateX(-75%); }
+}
+
+/* Ajuste para que se vea genial en celulares */
+@media (max-width: 768px) {
+    .carrusel-tira .foto img {
+        height: 300px; /* Más petisa en pantallas chicas para que no tape todo */
+    }
+}
+
+/* ==========================================================================
+   ESTILOS PARA EL FOOTER (ESAS COSITAS RICAS)
+   ========================================================================== */
+.footer-principal {
+    background-color: #111111; 
+    color: #ffffff;
+    padding: 60px 20px 20px 20px;
+    font-family: sans-serif; /* Se acoplará a la tipografía de tu página */
+}
+
+.contenedor-footer {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+}
+
+/* Títulos de las columnas */
+.columna-footer h3 {
+    color:tan; 
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.columna-footer h4 {
+    color: #ffffff;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    position: relative;
+    padding-bottom: 8px;
+}
+
+/* Línea sutil decorativa debajo de los títulos */
+.columna-footer h4::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 35px;
+    height: 2px;
+    background-color: #ff4757; 
+}
+
+/* Textos de la marca */
+.eslogan-footer {
+    font-style: italic;
+    color: #e0e0e0;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+}
+
+.descripcion-footer {
+    color: #aaaaaa;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* Listas de navegación y contacto */
+.columna-footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.columna-footer ul li {
+    margin-bottom: 12px;
+}
+
+.columna-footer ul li a {
+    color: #aaaaaa;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    font-size: 0.95rem;
+}
+
+/* Efecto hover en los enlaces */
+.columna-footer ul li a:hover {
+    color: #ff4757;
+    padding-left: 2px; /* Pequeño desplazamiento interactivo */
+    transition: all 0.3s ease;
+}
+
+.info-contacto li {
+    color: #aaaaaa;
+    font-size: 0.95rem;
+}
+
+/* Botones de Redes Sociales */
+.redes-sociales {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.link-red {
+    display: inline-block;
+    text-align: center;
+    padding: 10px;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.instagram {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+.whatsapp {
+    background-color: #25d366;
+}
+
+.link-red:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+    transition: all 0.3s ease;
+}
+
+/* Sección inferior de legales */
+.footer-legal {
+    max-width: 1200px;
+    margin: 50px auto 0 auto;
+    padding-top: 20px;
+    border-top: 1px solid #222222;
+    text-align: center;
+    color: #666666;
+    font-size: 0.85rem;
+}
+
+.footer-legal p {
+    margin: 5px 0;
+}
+
+.letra-chica {
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+}
+
+/* Adaptación responsive para celulares */
+@media (max-width: 768px) {
+    .footer-principal {
+        padding: 40px 15px 20px 15px;
+    }
+    .contenedor-footer {
+        gap: 30px;
+    }
+    .columna-footer h4 {
+        margin-bottom: 15px;
+    }
+}
