@@ -2,6 +2,7 @@
 
 Sitio web interactivo y responsive desarrollado para un servicio profesional de barra móvil y coctelería para eventos sociales y corporativos.
 
+🌐 **Demo en vivo:** [Ver sitio web funcionando](https://lucianopython.github.io/servicio-de-tragos-eventos/)
 
 ---
 
@@ -20,4 +21,4 @@ Sitio web interactivo y responsive desarrollado para un servicio profesional de 
 ---
 
 ## 👤 Desarrollador
-* **Nombre:** [luciano pisciottano ]
+* **Nombre:** Luciano Pisciottano
